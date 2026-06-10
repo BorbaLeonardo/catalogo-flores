@@ -11,10 +11,11 @@ app.use(express.json());
 app.use(express.static(__dirname));
 
 const db = mysql.createConnection({
-  host: "localhost",
-  user: "root",
-  password: "12345",
-  database: "catalogoflores",
+  host: process.env.MYSQLHOST || "localhost",
+  user: process.env.MYSQLUSER || "root",
+  password: process.env.MYSQLPASSWORD || "12345",
+  database: process.env.MYSQLDATABASE || "catalogoflores",
+  port: process.env.MYSQLPORT || 3306,
 });
 
 db.connect((erro) => {
