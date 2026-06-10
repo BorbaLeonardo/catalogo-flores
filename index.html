@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Catálogo de Flores</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>Catálogo de Flores</h1>
+
+      <div class="formulario">
+        <input type="text" id="nome" placeholder="Nome da flor" />
+        <input type="text" id="categoria" placeholder="Categoria" />
+        <input type="text" id="descricao" placeholder="Descrição" />
+        <input type="number" id="preco" placeholder="Preço" step="0.01" />
+        <button onclick="cadastrarFlor()">Cadastrar Flor</button>
+      </div>
+
+      <div id="listaFlores"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
